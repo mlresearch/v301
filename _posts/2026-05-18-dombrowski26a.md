@@ -12,7 +12,7 @@ abstract: The recent surge in options for diffusion model-based synthetic data s
   we measure whether a diffusion model reproduces these fingerprints verbatim (a privacy
   breach) or ignores them entirely (a fairness violation) and introduce an indicator
   t\’{to} quantify finished models for the likelihood of reproducing training samples.Extensive
-  experiments on real and synthetic medical imaging datasets reveal that na{ï}ve diffusion
+  experiments on real and synthetic medical imaging datasets reveal that naïve diffusion
   model training can lead to privacy leaks or unfair coverage.By systematically incorporating
   SAFs and monitoring t\’, we demonstrate how to balance privacy and fairness objectives.Our
   evaluation framework provides actionable guidance for designing generative models
