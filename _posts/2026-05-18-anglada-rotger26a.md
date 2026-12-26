@@ -16,7 +16,7 @@ abstract: 'Accurate detection and classification of cell nuclei in histopatholog
   We further show that DualU-Net is more robust to staining variations, a common challenge
   in digital pathology workflows. The model has been successfully deployed in clinical
   settings as part of the DigiPatICS initiative, operating across eight hospitals
-  within the Institut Catal{à} de la Salut (ICS) network, highlighting the practical
+  within the Institut Català de la Salut (ICS) network, highlighting the practical
   viability of DualU-Net as an efficient and scalable solution for nuclei segmentation
   and classification in real-world pathology applications. The code and pretrained
   model weights are publicly available on https://github.com/davidanglada/DualU-Net.'
